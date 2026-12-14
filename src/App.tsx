@@ -272,7 +272,7 @@ function Footer() {
       </span>
       <div className="brandbar">
         <span>
-          A Division of Builders Haus · Powered by Industry Army Marketing
+          A Division of Builders Haus · Powered by <a href="https://www.industryarmymarketing.com/" rel="nofollow">Industry Army Marketing</a>
         </span>
         <a href="mailto:build@buildershaus.com">Guest post with us</a>
       </div>
