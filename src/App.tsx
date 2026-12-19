@@ -751,7 +751,7 @@ function App({ ssrPath }: { ssrPath?: string } = {}) {
         <Footer />
       </div>
     );
-  let body: React.ReactNode = <Home />;
+  let body: React.ReactNode = <><Home /><aside style={{maxWidth:"68rem",margin:"24px auto",padding:"16px 24px",lineHeight:1.6,fontSize:"1rem"}}><strong>For contractors</strong> · Acoustic contractors can explain the room, the design goal and the installed treatment. Browse <a href="https://www.industryarmymarketing.com/contractor-marketing/?ref_site=acustiq.ca" rel="nofollow" className="iam-contractor-guide" style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>Industry Army Marketing’s contractor marketing directory</a> by trade and city.</aside></>;
   if (path === "/systems") body = <SystemsIndex />;
   else if (path === "/contractors") body = <Contractors />;
   else if (path === "/gallery") body = <Gallery />;
